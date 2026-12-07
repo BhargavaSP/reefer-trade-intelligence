@@ -1,0 +1,131 @@
+port,destination_region,hs_chapter,lane_usd_bn,transit_days,composite_risk,anomaly_flag,anomaly_score
+Nhava Sheva,North America,30,7.757,28.0,61.2,anomaly,-0.7571471104658584
+Chennai,North America,30,2.585,34.0,73.5,anomaly,-0.682854082019511
+Mundra,North America,30,3.3240000000000003,27.0,52.4,anomaly,-0.6587737089825961
+Mundra,Middle East,2,0.931,5.0,32.2,anomaly,-0.647510993091543
+Nhava Sheva,Middle East,2,1.304,7.0,41.9,normal,-0.6367853384352535
+Vizag,North America,3,0.919,35.0,69.0,normal,-0.6238629310349413
+Mangalore,Middle East,3,0.065,9.0,29.3,normal,-0.60964625578486
+Chennai,North America,3,0.45899999999999996,34.0,73.5,normal,-0.5884560519928784
+Nhava Sheva,Europe West,30,2.222,22.0,55.9,normal,-0.5869898188984388
+Mundra,Middle East,3,0.024,5.0,32.2,normal,-0.5731647681977775
+Kochi,North America,3,0.751,32.0,60.0,normal,-0.5611883894509226
+Mundra,Europe West,30,0.952,21.0,47.1,normal,-0.5472046769135668
+Nhava Sheva,Southeast Asia,2,1.1720000000000002,14.0,57.0,normal,-0.5453172000100565
+Nhava Sheva,Africa West,30,0.621,30.0,70.6,normal,-0.5431447350441974
+Mundra,Middle East,30,0.29300000000000004,5.0,32.2,normal,-0.5392247586532484
+Nhava Sheva,Middle East,30,0.6869999999999999,7.0,41.9,normal,-0.5350998669597292
+Chennai,Europe West,30,0.743,28.0,68.2,normal,-0.533660962990162
+Chennai,North America,2,0.0,34.0,73.5,normal,-0.5303956549114239
+Chennai,North America,8,0.021,34.0,73.5,normal,-0.5270343014637543
+Mundra,Middle East,4,0.14200000000000002,5.0,32.2,normal,-0.5235032278361749
+Mundra,Middle East,8,0.257,5.0,32.2,normal,-0.5226667037132545
+Vizag,East Asia,3,0.649,15.0,43.3,normal,-0.52250504529458
+Mundra,Middle East,7,0.181,5.0,32.2,normal,-0.5186760820249136
+Vizag,Europe West,3,0.381,30.0,64.6,normal,-0.517012348246556
+Kochi,Middle East,4,0.056,10.0,31.9,normal,-0.5168794683794287
+Nhava Sheva,Africa East,30,1.024,15.0,56.6,normal,-0.5164353635726964
+Chennai,North America,7,0.054,34.0,73.5,normal,-0.513334520557793
+Chennai,North America,4,0.054,34.0,73.5,normal,-0.513334520557793
+Nhava Sheva,Middle East,8,0.515,7.0,41.9,normal,-0.5116220499050569
+Kochi,Europe West,3,0.312,23.0,44.2,normal,-0.5097925156746945
+Nhava Sheva,Southeast Asia,30,0.871,14.0,57.0,normal,-0.5065413799773018
+Kochi,Middle East,8,0.091,10.0,31.9,normal,-0.5051065866151713
+Nhava Sheva,Middle East,3,0.042,7.0,41.9,normal,-0.5014576836561859
+Mundra,Africa East,30,0.439,14.0,39.8,normal,-0.5014194359909097
+Kochi,Middle East,3,0.081,10.0,31.9,normal,-0.5000123616543719
+Mundra,Southeast Asia,2,0.837,15.0,49.79999999999999,normal,-0.4967749284539373
+Kochi,North America,4,0.028,32.0,60.0,normal,-0.4932712518630395
+Kochi,North America,8,0.012,32.0,60.0,normal,-0.49154953338704743
+Nhava Sheva,Africa West,2,0.039,30.0,70.6,normal,-0.4862529886570524
+Nhava Sheva,East Asia,3,0.265,20.0,61.5,normal,-0.48113539492399193
+Mangalore,Europe West,3,0.242,24.0,51.3,normal,-0.47796865857208964
+Chennai,Europe West,3,0.191,28.0,68.2,normal,-0.475801562324476
+Vizag,Southeast Asia,3,0.303,11.0,40.4,normal,-0.4756648434447257
+Nhava Sheva,Middle East,4,0.214,7.0,41.9,normal,-0.4708069481478703
+Chennai,Middle East,2,0.371,12.0,53.3,normal,-0.4706548925405341
+Nhava Sheva,Middle East,7,0.264,7.0,41.9,normal,-0.469746347953538
+Kochi,Europe West,8,0.053,23.0,44.2,normal,-0.46913646257356
+Mundra,North America,3,0.20900000000000002,27.0,52.4,normal,-0.46657260432569886
+Kochi,Europe West,4,0.0,23.0,44.2,normal,-0.4665005213413957
+Chennai,Europe West,4,0.001,28.0,68.2,normal,-0.46314021752408313
+Nhava Sheva,Europe North,30,0.21,25.0,58.4,normal,-0.45956694901856565
+Chennai,Southeast Asia,2,0.334,10.0,44.9,normal,-0.45926710506711266
+Nhava Sheva,North America,3,0.376,28.0,61.2,normal,-0.45813119541113656
+Nhava Sheva,Africa West,7,0.005,30.0,70.6,normal,-0.45602544870140177
+Nhava Sheva,East Asia,30,0.151,20.0,61.5,normal,-0.45568994185362527
+Nhava Sheva,Africa West,3,0.0,30.0,70.6,normal,-0.4554016014897046
+Chennai,Europe West,7,0.064,28.0,68.2,normal,-0.45282296005868566
+Chennai,Europe West,8,0.091,28.0,68.2,normal,-0.4527681706044718
+Mangalore,Southeast Asia,3,0.192,13.0,41.9,normal,-0.4523850690553942
+Chennai,Southeast Asia,30,0.29,10.0,44.9,normal,-0.4483329783948496
+Chennai,Southeast Asia,3,0.151,10.0,44.9,normal,-0.4477312827832514
+Nhava Sheva,Africa West,4,0.003,30.0,70.6,normal,-0.4466014925503392
+Nhava Sheva,Africa West,8,0.002,30.0,70.6,normal,-0.446369743594669
+Kochi,Southeast Asia,3,0.249,12.0,42.79999999999999,normal,-0.4461448521246056
+Nhava Sheva,East Asia,8,0.034999999999999996,20.0,61.5,normal,-0.44556040603306984
+Nhava Sheva,East Asia,7,0.07300000000000001,20.0,61.5,normal,-0.44447194520816136
+Mundra,Southeast Asia,30,0.374,15.0,49.79999999999999,normal,-0.44258620951783617
+Chennai,Middle East,30,0.22899999999999998,12.0,53.3,normal,-0.4406308754275455
+Nhava Sheva,East Asia,2,0.0,20.0,61.5,normal,-0.44042110538799434
+Mundra,North America,2,0.001,27.0,52.4,normal,-0.4400231325236033
+Nhava Sheva,East Asia,4,0.005,20.0,61.5,normal,-0.4399044908686555
+Mundra,North America,8,0.036000000000000004,27.0,52.4,normal,-0.4386416115560055
+Nhava Sheva,Southeast Asia,4,0.038,14.0,57.0,normal,-0.43846510649705417
+Chennai,Southeast Asia,4,0.017,10.0,44.9,normal,-0.4365201831187954
+Mundra,North America,7,0.08399999999999999,27.0,52.4,normal,-0.43643730145237913
+Chennai,Southeast Asia,7,0.052,10.0,44.9,normal,-0.43495464571445336
+Chennai,Middle East,3,0.049,12.0,53.3,normal,-0.4346138492912165
+Nhava Sheva,Europe West,8,0.302,22.0,55.9,normal,-0.43358628373046465
+Chennai,Southeast Asia,8,0.025,10.0,44.9,normal,-0.4335362323468802
+Mundra,North America,4,0.072,27.0,52.4,normal,-0.4330327455031192
+Mundra,Europe West,8,0.15,21.0,47.1,normal,-0.43271095035148954
+Kochi,Southeast Asia,4,0.011,12.0,42.79999999999999,normal,-0.42989319915820395
+Kochi,Southeast Asia,8,0.015,12.0,42.79999999999999,normal,-0.4295383465151077
+Chennai,Middle East,8,0.154,12.0,53.3,normal,-0.4287407147361713
+Chennai,East Asia,3,0.325,14.0,47.8,normal,-0.42741203311692283
+Mundra,Europe West,4,0.002,21.0,47.1,normal,-0.4270113191383247
+Nhava Sheva,Southeast Asia,3,0.124,14.0,57.0,normal,-0.4268725427180007
+Nhava Sheva,Southeast Asia,7,0.119,14.0,57.0,normal,-0.426391978985628
+Mundra,Europe West,7,0.10200000000000001,21.0,47.1,normal,-0.42604898834136534
+Nhava Sheva,Southeast Asia,8,0.08600000000000001,14.0,57.0,normal,-0.42596626364949475
+Mundra,Europe West,3,0.087,21.0,47.1,normal,-0.4244576504093335
+Chennai,Middle East,7,0.113,12.0,53.3,normal,-0.4233430397354941
+Mundra,Africa East,2,0.008,14.0,39.8,normal,-0.4233341029285629
+Mundra,Africa East,4,0.001,14.0,39.8,normal,-0.4229336966560131
+Mundra,Africa East,8,0.001,14.0,39.8,normal,-0.4229336966560131
+Chennai,Middle East,4,0.10400000000000001,12.0,53.3,normal,-0.4227949685442554
+Mundra,Africa East,3,0.004,14.0,39.8,normal,-0.42257854177690146
+Nhava Sheva,Europe North,7,0.009000000000000001,25.0,58.4,normal,-0.4219560366828541
+Nhava Sheva,North America,7,0.123,28.0,61.2,normal,-0.42194501047652283
+Nhava Sheva,North America,2,0.001,28.0,61.2,normal,-0.42135413511531006
+Nhava Sheva,Europe North,4,0.0,25.0,58.4,normal,-0.4205490675953188
+Mundra,Africa East,7,0.007,14.0,39.8,normal,-0.4196216806491885
+Nhava Sheva,Europe North,8,0.007,25.0,58.4,normal,-0.41836853334932056
+Nhava Sheva,Africa East,8,0.001,15.0,56.6,normal,-0.41825316391199013
+Nhava Sheva,North America,4,0.108,28.0,61.2,normal,-0.41736064417760294
+Nhava Sheva,Europe North,3,0.001,25.0,58.4,normal,-0.41662740482538735
+Nhava Sheva,North America,8,0.07100000000000001,28.0,61.2,normal,-0.4155669606524769
+Nhava Sheva,Africa East,7,0.011,15.0,56.6,normal,-0.4151351292247239
+Vizag,Middle East,3,0.101,14.0,49.8,normal,-0.41417720590448387
+Nhava Sheva,Africa East,4,0.002,15.0,56.6,normal,-0.41413068844631123
+Nhava Sheva,Africa East,3,0.006,15.0,56.6,normal,-0.41282648766846064
+Nhava Sheva,Africa East,2,0.009999999999999998,15.0,56.6,normal,-0.4127445270762583
+Nhava Sheva,Europe West,3,0.156,22.0,55.9,normal,-0.4101747277885041
+Nhava Sheva,Europe West,4,0.002,22.0,55.9,normal,-0.4089721603043884
+Nhava Sheva,Europe West,7,0.15,22.0,55.9,normal,-0.40854145104084205
+Mundra,East Asia,3,0.148,21.0,54.3,normal,-0.40284010119557895
+Mundra,Southeast Asia,7,0.082,15.0,49.79999999999999,normal,-0.40273631436520885
+Mundra,Southeast Asia,4,0.026,15.0,49.79999999999999,normal,-0.40239205966493796
+Mundra,Southeast Asia,3,0.069,15.0,49.79999999999999,normal,-0.40006238657807025
+Mundra,Southeast Asia,8,0.043000000000000003,15.0,49.79999999999999,normal,-0.3999706910095414
+Mundra,East Asia,30,0.064,21.0,54.3,normal,-0.3947458035792274
+Mundra,East Asia,8,0.017,21.0,54.3,normal,-0.39417614802881207
+Chennai,East Asia,2,0.0,14.0,47.8,normal,-0.3941009150181143
+Chennai,East Asia,30,0.051000000000000004,14.0,47.8,normal,-0.39380292739493183
+Chennai,East Asia,7,0.032,14.0,47.8,normal,-0.39333937620147796
+Chennai,East Asia,8,0.009999999999999998,14.0,47.8,normal,-0.39309913767312593
+Mundra,East Asia,7,0.051000000000000004,21.0,54.3,normal,-0.39277694719562856
+Chennai,East Asia,4,0.003,14.0,47.8,normal,-0.39240387048316233
+Mundra,East Asia,4,0.003,21.0,54.3,normal,-0.3901060520745224
+Mundra,East Asia,2,0.0,21.0,54.3,normal,-0.3890259334140521

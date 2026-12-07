@@ -1,0 +1,13 @@
+port,state,type,container_teu_mn,total_cargo_mtpa
+Mundra,Gujarat,private,7.7,180.0
+Nhava Sheva,Maharashtra,major,6.9,87.0
+Chennai,Tamil Nadu,major,2.2,55.0
+Kolkata,West Bengal,major,0.95,65.0
+Vizag,Andhra Pradesh,major,0.35,75.0
+Kandla,Gujarat,major,0.25,140.0
+Tuticorin,Tamil Nadu,major,0.9,42.0
+Kochi,Kerala,major,0.75,35.0
+Krishnapatnam,Andhra Pradesh,private,0.6,65.0
+Mangalore,Karnataka,major,0.085,42.0
+Hazira,Gujarat,private,0.9,28.0
+Mormugao,Goa,major,0.015,15.0
