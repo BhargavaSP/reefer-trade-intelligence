@@ -49,15 +49,10 @@ if page == "Overview":
     col4.metric("Destination Countries", "150+")
 
     st.markdown("---")
-
-yearly = monthly.groupby([monthly['date'].dt.year.astype(int), 'commodity'])['usd_bn'].sum().reset_index()
-yearly.columns = ['year', 'commodity', 'usd_bn']
-yearly['year'] = yearly['year'].astype(str)
-fig = px.line(yearly, x='year', y='usd_bn', color='commodity', markers=True,
-              title="India's Cold Chain Exports by Commodity, 2020-2024 (USD Bn)")
-    yearly['year'] = yearly['year'].astype(str)   # <-- THE FIX
-    fig = px.line(yearly, x='year', y='usd_bn', color='commodity', markers=True,
-                  title="India's Cold Chain Exports by Commodity, 2020-2024 (USD Bn)")
+    yearly = monthly.groupby([monthly['date'].dt.year, 'commodity'])['usd_bn'].sum().reset_index()
+    yearly.columns = ['year', 'commodity', 'usd_bn']
+    yearly['year'] = yearly['year'].astype(str)
+    fig = px.line(yearly, x='year', y='usd_bn', color='commodity', markers=True, title="India's Cold Chain Exports by Commodity, 2020-2024 (USD Bn)")
     fig.update_layout(template='plotly_white', height=450)
     st.plotly_chart(fig, use_container_width=True)
 
