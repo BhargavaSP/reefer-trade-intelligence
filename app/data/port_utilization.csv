@@ -1,0 +1,15 @@
+port,utilization_pct,avg_dwell_hrs,congestion_risk
+Nhava Sheva,88,72,76
+Mundra,78,48,56
+Chennai,82,60,64
+Kolkata,65,96,30
+Vizag,70,60,40
+Kandla,72,72,44
+Tuticorin,68,60,36
+Kochi,60,72,20
+Mangalore,55,72,10
+Krishnapatnam,70,60,40
+Hazira,75,60,50
+Mormugao,45,96,0
+Hyderabad Air,85,24,70
+Delhi Air,90,24,80
