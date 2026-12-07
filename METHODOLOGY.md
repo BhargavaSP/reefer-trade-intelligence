@@ -10,7 +10,7 @@ A supply chain analytics platform for India's cold chain maritime exports. Maps 
 
 ## 1. Problem Statement
 
-India exports roughly \$75 billion of cold chain commodities each year — pharmaceuticals, seafood, meat, dairy, vegetables, and fruits. These shipments move through 12 major ports to over 150 destination countries, carried by a concentrated set of shipping lines, often via transshipment hubs like Singapore, Colombo, and Jebel Ali.
+India exports roughly \$75 billion of cold chain commodities each year: pharmaceuticals, seafood, meat, dairy, vegetables, and fruits. These shipments move through 12 major ports to over 150 destination countries, carried by a concentrated set of shipping lines, often via transshipment hubs like Singapore, Colombo, and Jebel Ali.
 
 Three structural problems make this network fragile:
 
