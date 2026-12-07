@@ -29,7 +29,7 @@ st.sidebar.markdown("**Reefer Trade Intelligence Platform**")
 st.sidebar.markdown("India's Cold Chain Maritime Exports")
 st.sidebar.markdown("---")
 
-page = st.sidebar.radio("Navigate", ["Overview", "Trade Flows", "Forecasts", "Risk", "Methodology"])
+page = st.sidebar.radio("Navigate", ["Overview", "Trade Flows", "Forecasts", "Risk", "Recommender", "Methodology"])
 
 st.sidebar.markdown("---")
 st.sidebar.caption("Built by Bhargava Sriram P")
@@ -133,6 +133,88 @@ elif page == "Risk":
                      color_discrete_map={'normal': 'lightblue', 'anomaly': 'crimson'})
     fig.update_layout(height=450)
     st.plotly_chart(fig, use_container_width=True)
+    
+elif page == "Recommender":
+    st.title("Route Recommender")
+    st.caption("Pick a commodity and destination. Adjust what matters most to you. Get the top-ranked Indian port options.")
+
+    col_a, col_b = st.columns(2)
+    with col_a:
+        chapter_options = {'pharma': '30', 'seafood': '03', 'meat': '02',
+                           'dairy': '04', 'vegetables': '07', 'fruits': '08'}
+        commodity_pick = st.selectbox("Commodity", list(chapter_options.keys()))
+        hs_pick = chapter_options[commodity_pick]
+
+    with col_b:
+        dest_options = sorted(risk['destination_region'].dropna().unique().tolist())
+        dest_pick = st.selectbox("Destination region", dest_options)
+
+    st.markdown("### Priority Weights")
+    st.caption("Slide to the right to make that factor matter more.")
+
+    col1, col2, col3 = st.columns(3)
+    with col1:
+        w_time = st.slider("Transit Time", 0, 100, 33)
+    with col2:
+        w_risk = st.slider("Cold Chain Risk", 0, 100, 34)
+    with col3:
+        w_cost = st.slider("Port Congestion Cost", 0, 100, 33)
+
+    total_w = w_time + w_risk + w_cost
+    if total_w == 0:
+        total_w = 1
+    w_time_n, w_risk_n, w_cost_n = w_time/total_w, w_risk/total_w, w_cost/total_w
+
+    candidates = risk[
+        (risk['hs_chapter'].astype(str).str.zfill(2) == hs_pick) &
+        (risk['destination_region'] == dest_pick)
+    ].copy()
+
+    if len(candidates) == 0:
+        st.warning("No port-destination pairs found for this combination. Try another destination.")
+    else:
+        port_util = pd.read_csv(DATA_DIR / "port_utilization.csv")
+        candidates = candidates.merge(port_util[['port', 'utilization_pct']], on='port', how='left')
+        candidates['utilization_pct'] = candidates['utilization_pct'].fillna(70)
+
+        candidates['score_time'] = candidates['transit_days'] / candidates['transit_days'].max() * 100
+        candidates['score_risk'] = candidates['composite_risk']
+        candidates['score_cost'] = candidates['utilization_pct']
+
+        candidates['composite_score'] = (
+            w_time_n * candidates['score_time'] +
+            w_risk_n * candidates['score_risk'] +
+            w_cost_n * candidates['score_cost']
+        ).round(1)
+
+        ranked = (
+            candidates
+            .groupby('port')
+            .agg({
+                'composite_score': 'mean',
+                'transit_days': 'mean',
+                'composite_risk': 'mean',
+                'utilization_pct': 'mean',
+                'transshipment': lambda x: x.mode().iloc[0] if len(x) > 0 else 'unknown'
+            })
+            .round(1)
+            .reset_index()
+            .sort_values('composite_score', ascending=True)
+            .head(8)
+        )
+        ranked.columns = ['Port', 'Score (lower better)', 'Transit Days', 'Risk', 'Port Utilization %', 'Routing']
+
+        st.markdown(f"### Recommended Ports for {commodity_pick.title()} → {dest_pick}")
+        st.dataframe(ranked, use_container_width=True, hide_index=True)
+
+        fig = px.bar(ranked, x='Score (lower better)', y='Port', orientation='h',
+                     title='Port Rankings — Lower Score = Better Match',
+                     color='Score (lower better)', color_continuous_scale='Teal')
+        fig.update_layout(template='plotly_white', height=400, yaxis={'categoryorder':'total descending'})
+        st.plotly_chart(fig, use_container_width=True)
+
+        best = ranked.iloc[0]
+        st.success(f"**Top pick: {best['Port']}** — Transit {best['Transit Days']:.0f} days, Risk {best['Risk']:.0f}/100, Utilization {best['Port Utilization %']:.0f}%, Routing: {best['Routing']}")
 
 elif page == "Methodology":
     st.title("Methodology & Data Sources")
