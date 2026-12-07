@@ -5,6 +5,8 @@ India's cold chain maritime exports — mapped, forecasted, and risk-scored.
 ## Live Dashboard
 🚢 **[bhargavasp-rtip.streamlit.app](https://bhargavasp-rtip.streamlit.app)**
 
+📄 **[Full Methodology](./METHODOLOGY.md)** — data sources, modeling choices, limitations
+
 ## What It Does
 - Maps India's $75B+ cold chain export network: pharma, seafood, meat, dairy, vegetables, fruits
 - Forecasts 24 months ahead at the (port × commodity) level using Prophet + XGBoost
