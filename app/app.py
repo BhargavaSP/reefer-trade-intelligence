@@ -32,7 +32,8 @@ st.sidebar.markdown("---")
 page = st.sidebar.radio("Navigate", ["Overview", "Trade Flows", "Forecasts", "Risk", "Methodology"])
 
 st.sidebar.markdown("---")
-st.sidebar.caption("Built by Bhargava Sriram P\nBITS Hyderabad, 2026")
+st.sidebar.caption("Built by Bhargava Sriram P")
+st.sidebar.caption("BITS Hyderabad, 2026")
 st.sidebar.caption("[GitHub repo](https://github.com/BhargavaSP/reefer-trade-intelligence)")
 
 if page == "Overview":
@@ -49,8 +50,12 @@ if page == "Overview":
 
     st.markdown("---")
 
-    yearly = monthly.groupby([monthly['date'].dt.year, 'commodity'])['usd_bn'].sum().reset_index()
-    yearly.columns = ['year', 'commodity', 'usd_bn']
+yearly = monthly.groupby([monthly['date'].dt.year.astype(int), 'commodity'])['usd_bn'].sum().reset_index()
+yearly.columns = ['year', 'commodity', 'usd_bn']
+yearly['year'] = yearly['year'].astype(str)
+fig = px.line(yearly, x='year', y='usd_bn', color='commodity', markers=True,
+              title="India's Cold Chain Exports by Commodity, 2020-2024 (USD Bn)")
+    yearly['year'] = yearly['year'].astype(str)   # <-- THE FIX
     fig = px.line(yearly, x='year', y='usd_bn', color='commodity', markers=True,
                   title="India's Cold Chain Exports by Commodity, 2020-2024 (USD Bn)")
     fig.update_layout(template='plotly_white', height=450)
