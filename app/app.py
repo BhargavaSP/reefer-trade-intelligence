@@ -218,6 +218,8 @@ elif page == "Recommender":
 
 elif page == "Methodology":
     st.title("Methodology & Data Sources")
+    st.markdown("📄 **[Download full methodology document](https://github.com/BhargavaSP/reefer-trade-intelligence/blob/main/METHODOLOGY.md)** — expanded version with pipeline diagrams, full MAPE tables, and future work.")
+    st.markdown("---")
     st.markdown("""
 ### Data
 - **UN Comtrade** — India's exports by commodity × country × month (HS 02, 03, 04, 07, 08, 30)
@@ -244,3 +246,4 @@ Python · Pandas · Prophet · XGBoost · Scikit-Learn · PuLP · Plotly · Stre
 """)
     st.markdown("---")
     st.caption("Last updated: December 2026")
+
